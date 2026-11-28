@@ -3834,7 +3834,7 @@
         "tournamentCode": 5274,
         "scoreStatus": 0,
         "scoreStatusValue": "Normal",
-        "winner": 0,
+        "winner": 1,
         "team1": {
           "countryCode": "MAS",
           "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/MAS.png",
@@ -3929,7 +3929,7 @@
         "team2seed": null,
         "matchTime": "2026-11-28 12:00:00",
         "matchTimeUtc": "2026-11-28 06:30:00",
-        "matchStatus": "N",
+        "matchStatus": "F",
         "oopRound": "1",
         "oopText": "Starting at 12:00 PM",
         "oopTypeId": 1,
@@ -3940,12 +3940,25 @@
         "courtCode": "1",
         "courtIndex": 0,
         "locationName": "Main Location",
-        "duration": null,
+        "duration": 34,
         "matchOrder": null,
         "matchTypeId": 5,
         "matchTypeValue": "Mixed Doubles",
         "reliability": 0,
-        "score": [],
+        "score": [
+          {
+            "set": 1,
+            "home": 21,
+            "away": 17,
+            "serve": 1
+          },
+          {
+            "set": 2,
+            "home": 21,
+            "away": 18,
+            "serve": 1
+          }
+        ],
         "matches": [],
         "isTeamMatch": false
       }
@@ -3956,7 +3969,7 @@
         "tournamentCode": 5274,
         "scoreStatus": 0,
         "scoreStatusValue": "Normal",
-        "winner": 0,
+        "winner": 2,
         "team1": {
           "countryCode": "INA",
           "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
@@ -4051,7 +4064,7 @@
         "team2seed": null,
         "matchTime": "2026-11-28 12:10:00",
         "matchTimeUtc": "2026-11-28 06:40:00",
-        "matchStatus": "N",
+        "matchStatus": "F",
         "oopRound": "1",
         "oopText": "Starting at 12:10 PM",
         "oopTypeId": 1,
@@ -4062,12 +4075,25 @@
         "courtCode": "2",
         "courtIndex": 1,
         "locationName": "Main Location",
-        "duration": null,
+        "duration": 43,
         "matchOrder": null,
         "matchTypeId": 5,
         "matchTypeValue": "Mixed Doubles",
         "reliability": 0,
-        "score": [],
+        "score": [
+          {
+            "set": 1,
+            "home": 19,
+            "away": 21,
+            "serve": 2
+          },
+          {
+            "set": 2,
+            "home": 20,
+            "away": 22,
+            "serve": 2
+          }
+        ],
         "matches": [],
         "isTeamMatch": false
       }
@@ -4080,41 +4106,115 @@
         "scoreStatusValue": "Normal",
         "winner": 0,
         "team1": {
-          "countryCode": null,
-          "countryFlagUrl": null,
+          "countryCode": "MAS",
+          "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/MAS.png",
           "teamId": null,
           "teamName": null,
-          "players": [],
+          "players": [
+            {
+              "id": "99413",
+              "nameDisplay": "WEE Yee Hern",
+              "nameType": 1,
+              "firstName": "Yee Hern",
+              "lastName": "WEE",
+              "initials": "WY",
+              "nameShort": "WEE Y H ",
+              "nameShort2": "WEE",
+              "slug": "yee-hern-wee",
+              "countryCode": "MAS",
+              "countryName": null,
+              "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/MAS.png",
+              "avatar": {
+                "title": "Yee Hern WEE",
+                "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+              }
+            },
+            {
+              "id": "50985",
+              "nameDisplay": "Vannee GOBI",
+              "nameType": 0,
+              "firstName": "Vannee",
+              "lastName": "GOBI",
+              "initials": "VG",
+              "nameShort": "V GOBI",
+              "nameShort2": "GOBI",
+              "slug": "vannee-gobi",
+              "countryCode": "MAS",
+              "countryName": null,
+              "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/MAS.png",
+              "avatar": {
+                "title": "Vannee GOBI",
+                "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+              }
+            }
+          ],
           "linkName": null
         },
         "team2": {
-          "countryCode": null,
-          "countryFlagUrl": null,
+          "countryCode": "INA",
+          "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
           "teamId": null,
           "teamName": null,
-          "players": [],
+          "players": [
+            {
+              "id": "65854",
+              "nameDisplay": "Jafar HIDAYATULLAH",
+              "nameType": 0,
+              "firstName": "Jafar",
+              "lastName": "HIDAYATULLAH",
+              "initials": "JH",
+              "nameShort": "J HIDAYATULLAH",
+              "nameShort2": "HIDAYATULLAH",
+              "slug": "jafar-hidayatullah",
+              "countryCode": "INA",
+              "countryName": null,
+              "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
+              "avatar": {
+                "title": "Jafar HIDAYATULLAH",
+                "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1784100143/assets/players/thumbnail/65854.jpg"
+              }
+            },
+            {
+              "id": "87259",
+              "nameDisplay": "Rinjani Kwinnara NASTINE",
+              "nameType": 0,
+              "firstName": "Rinjani Kwinnara",
+              "lastName": "NASTINE",
+              "initials": "RN",
+              "nameShort": "R NASTINE",
+              "nameShort2": "NASTINE",
+              "slug": "rinjani-kwinnara-nastine",
+              "countryCode": "INA",
+              "countryName": null,
+              "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
+              "avatar": {
+                "title": "Rinjani Kwinnara NASTINE",
+                "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1784085912/assets/players/thumbnail/87259.jpg"
+              }
+            }
+          ],
           "linkName": null
         },
         "team1seed": null,
         "team2seed": null,
-        "matchTime": null,
-        "matchTimeUtc": null,
+        "matchTime": "2026-11-29 12:00:00",
+        "matchTimeUtc": "2026-11-29 06:30:00",
         "matchStatus": "N",
-        "oopRound": null,
-        "oopText": null,
-        "oopTypeId": null,
+        "oopRound": "1",
+        "oopText": "Starting at 12:00 PM",
+        "oopTypeId": 1,
         "eventName": "XD",
         "roundName": "Final",
         "drawName": "XD",
-        "courtName": "",
-        "courtCode": null,
-        "courtIndex": null,
-        "locationName": null,
+        "courtName": "Court 1",
+        "courtCode": "1",
+        "courtIndex": 0,
+        "locationName": "Main Location",
         "duration": null,
         "matchOrder": null,
         "matchTypeId": 5,
         "matchTypeValue": "Mixed Doubles",
-        "reliability": null,
+        "reliability": 0,
         "score": [],
         "matches": [],
         "isTeamMatch": false
@@ -8134,7 +8234,7 @@
       "isTeamMatch": false,
       "scoreStatus": 0,
       "scoreStatusValue": "Normal",
-      "winner": 0,
+      "winner": 1,
       "team1": {
         "countryCode": "MAS",
         "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/MAS.png",
@@ -8229,8 +8329,8 @@
       "team2seed": null,
       "matchTime": "2026-11-28 12:00:00",
       "matchTimeUtc": "2026-11-28 06:30:00",
-      "matchStatus": "N",
-      "matchStatusValue": "none",
+      "matchStatus": "F",
+      "matchStatusValue": "Finished",
       "oopRound": "1",
       "oopText": "Starting at 12:00 PM",
       "oopTypeId": 1,
@@ -8242,14 +8342,29 @@
       "courtCode": "1",
       "courtIndex": 0,
       "locationName": "Main Location",
-      "duration": null,
-      "time": "00:00",
+      "duration": 34,
+      "time": "00:34",
       "matchOrder": null,
       "matchTypeId": 5,
       "matchTypeValue": "Mixed Doubles",
       "matchTypeNo": null,
       "reliability": 0,
-      "score": [],
+      "score": [
+        {
+          "set": 1,
+          "home": 21,
+          "away": 17,
+          "lastPointWinner": null,
+          "serve": null
+        },
+        {
+          "set": 2,
+          "home": 21,
+          "away": 18,
+          "lastPointWinner": null,
+          "serve": null
+        }
+      ],
       "matches": []
     },
     {
@@ -8260,7 +8375,7 @@
       "isTeamMatch": false,
       "scoreStatus": 0,
       "scoreStatusValue": "Normal",
-      "winner": 0,
+      "winner": 2,
       "team1": {
         "countryCode": "INA",
         "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
@@ -8355,8 +8470,8 @@
       "team2seed": null,
       "matchTime": "2026-11-28 12:10:00",
       "matchTimeUtc": "2026-11-28 06:40:00",
-      "matchStatus": "N",
-      "matchStatusValue": "none",
+      "matchStatus": "F",
+      "matchStatusValue": "Finished",
       "oopRound": "1",
       "oopText": "Starting at 12:10 PM",
       "oopTypeId": 1,
@@ -8368,14 +8483,29 @@
       "courtCode": "2",
       "courtIndex": 1,
       "locationName": "Main Location",
-      "duration": null,
-      "time": "00:00",
+      "duration": 43,
+      "time": "00:43",
       "matchOrder": null,
       "matchTypeId": 5,
       "matchTypeValue": "Mixed Doubles",
       "matchTypeNo": null,
       "reliability": 0,
-      "score": [],
+      "score": [
+        {
+          "set": 1,
+          "home": 19,
+          "away": 21,
+          "lastPointWinner": null,
+          "serve": null
+        },
+        {
+          "set": 2,
+          "home": 20,
+          "away": 22,
+          "lastPointWinner": null,
+          "serve": null
+        }
+      ],
       "matches": []
     },
     {
@@ -8388,45 +8518,119 @@
       "scoreStatusValue": "Normal",
       "winner": 0,
       "team1": {
-        "countryCode": null,
-        "countryFlagUrl": null,
+        "countryCode": "MAS",
+        "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/MAS.png",
         "teamId": null,
         "teamName": null,
-        "players": [],
+        "players": [
+          {
+            "id": "99413",
+            "nameDisplay": "WEE Yee Hern",
+            "nameType": 1,
+            "firstName": "Yee Hern",
+            "lastName": "WEE",
+            "initials": "WY",
+            "nameShort": "WEE Y H ",
+            "nameShort2": "WEE",
+            "slug": "yee-hern-wee",
+            "countryCode": "MAS",
+            "countryName": null,
+            "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/MAS.png",
+            "avatar": {
+              "title": "Yee Hern WEE",
+              "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_male.jpg"
+            }
+          },
+          {
+            "id": "50985",
+            "nameDisplay": "Vannee GOBI",
+            "nameType": 0,
+            "firstName": "Vannee",
+            "lastName": "GOBI",
+            "initials": "VG",
+            "nameShort": "V GOBI",
+            "nameShort2": "GOBI",
+            "slug": "vannee-gobi",
+            "countryCode": "MAS",
+            "countryName": null,
+            "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/MAS.png",
+            "avatar": {
+              "title": "Vannee GOBI",
+              "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/assets/players/thumbnail/profile_female.jpg"
+            }
+          }
+        ],
         "linkName": null
       },
       "team2": {
-        "countryCode": null,
-        "countryFlagUrl": null,
+        "countryCode": "INA",
+        "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
         "teamId": null,
         "teamName": null,
-        "players": [],
+        "players": [
+          {
+            "id": "65854",
+            "nameDisplay": "Jafar HIDAYATULLAH",
+            "nameType": 0,
+            "firstName": "Jafar",
+            "lastName": "HIDAYATULLAH",
+            "initials": "JH",
+            "nameShort": "J HIDAYATULLAH",
+            "nameShort2": "HIDAYATULLAH",
+            "slug": "jafar-hidayatullah",
+            "countryCode": "INA",
+            "countryName": null,
+            "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
+            "avatar": {
+              "title": "Jafar HIDAYATULLAH",
+              "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1784100143/assets/players/thumbnail/65854.jpg"
+            }
+          },
+          {
+            "id": "87259",
+            "nameDisplay": "Rinjani Kwinnara NASTINE",
+            "nameType": 0,
+            "firstName": "Rinjani Kwinnara",
+            "lastName": "NASTINE",
+            "initials": "RN",
+            "nameShort": "R NASTINE",
+            "nameShort2": "NASTINE",
+            "slug": "rinjani-kwinnara-nastine",
+            "countryCode": "INA",
+            "countryName": null,
+            "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
+            "avatar": {
+              "title": "Rinjani Kwinnara NASTINE",
+              "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1784085912/assets/players/thumbnail/87259.jpg"
+            }
+          }
+        ],
         "linkName": null
       },
       "team1seed": null,
       "team2seed": null,
-      "matchTime": null,
-      "matchTimeUtc": null,
+      "matchTime": "2026-11-29 12:00:00",
+      "matchTimeUtc": "2026-11-29 06:30:00",
       "matchStatus": "N",
       "matchStatusValue": "none",
-      "oopRound": null,
-      "oopText": null,
-      "oopTypeId": null,
+      "oopRound": "1",
+      "oopText": "Starting at 12:00 PM",
+      "oopTypeId": 1,
       "eventName": "XD",
       "roundName": "Final",
       "drawName": "XD",
       "drawCode": "10",
-      "courtName": "",
-      "courtCode": null,
-      "courtIndex": null,
-      "locationName": null,
+      "courtName": "Court 1",
+      "courtCode": "1",
+      "courtIndex": 0,
+      "locationName": "Main Location",
       "duration": null,
       "time": "00:00",
       "matchOrder": null,
       "matchTypeId": 5,
       "matchTypeValue": "Mixed Doubles",
       "matchTypeNo": null,
-      "reliability": null,
+      "reliability": 0,
       "score": [],
       "matches": []
     }

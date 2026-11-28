@@ -3845,7 +3845,7 @@
         "tournamentCode": 5274,
         "scoreStatus": 0,
         "scoreStatusValue": "Normal",
-        "winner": 0,
+        "winner": 1,
         "team1": {
           "countryCode": "INA",
           "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
@@ -3938,9 +3938,9 @@
         },
         "team1seed": "1",
         "team2seed": "7",
-        "matchTime": "2026-11-28 15:20:00",
-        "matchTimeUtc": "2026-11-28 09:50:00",
-        "matchStatus": "N",
+        "matchTime": "2026-11-28 15:25:00",
+        "matchTimeUtc": "2026-11-28 10:25:00",
+        "matchStatus": "F",
         "oopRound": "5",
         "oopText": "Followed by",
         "oopTypeId": 0,
@@ -3951,12 +3951,25 @@
         "courtCode": "1",
         "courtIndex": 0,
         "locationName": "Main Location",
-        "duration": null,
+        "duration": 34,
         "matchOrder": null,
         "matchTypeId": 3,
         "matchTypeValue": "Men's Doubles",
         "reliability": 1,
-        "score": [],
+        "score": [
+          {
+            "set": 1,
+            "home": 21,
+            "away": 14,
+            "serve": 1
+          },
+          {
+            "set": 2,
+            "home": 21,
+            "away": 13,
+            "serve": 1
+          }
+        ],
         "matches": [],
         "isTeamMatch": false
       }
@@ -3967,7 +3980,7 @@
         "tournamentCode": 5274,
         "scoreStatus": 0,
         "scoreStatusValue": "Normal",
-        "winner": 0,
+        "winner": 1,
         "team1": {
           "countryCode": "KOR",
           "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/KOR.png",
@@ -4060,9 +4073,9 @@
         },
         "team1seed": null,
         "team2seed": "2",
-        "matchTime": "2026-11-28 13:40:00",
-        "matchTimeUtc": "2026-11-28 08:10:00",
-        "matchStatus": "N",
+        "matchTime": "2026-11-28 13:15:00",
+        "matchTimeUtc": "2026-11-28 08:15:00",
+        "matchStatus": "F",
         "oopRound": "3",
         "oopText": "Followed by",
         "oopTypeId": 0,
@@ -4073,12 +4086,25 @@
         "courtCode": "1",
         "courtIndex": 0,
         "locationName": "Main Location",
-        "duration": null,
+        "duration": 43,
         "matchOrder": null,
         "matchTypeId": 3,
         "matchTypeValue": "Men's Doubles",
         "reliability": 1,
-        "score": [],
+        "score": [
+          {
+            "set": 1,
+            "home": 21,
+            "away": 16,
+            "serve": 1
+          },
+          {
+            "set": 2,
+            "home": 22,
+            "away": 20,
+            "serve": 1
+          }
+        ],
         "matches": [],
         "isTeamMatch": false
       }
@@ -4091,41 +4117,115 @@
         "scoreStatusValue": "Normal",
         "winner": 0,
         "team1": {
-          "countryCode": null,
-          "countryFlagUrl": null,
+          "countryCode": "INA",
+          "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
           "teamId": null,
           "teamName": null,
-          "players": [],
+          "players": [
+            {
+              "id": "99781",
+              "nameDisplay": "Raymond INDRA",
+              "nameType": 0,
+              "firstName": "Raymond",
+              "lastName": "INDRA",
+              "initials": "RI",
+              "nameShort": "R INDRA",
+              "nameShort2": "INDRA",
+              "slug": "raymond-indra",
+              "countryCode": "INA",
+              "countryName": null,
+              "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
+              "avatar": {
+                "title": "Raymond INDRA",
+                "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1784013460/assets/players/thumbnail/99781.jpg"
+              }
+            },
+            {
+              "id": "55669",
+              "nameDisplay": "Nikolaus JOAQUIN",
+              "nameType": 0,
+              "firstName": "Nikolaus",
+              "lastName": "JOAQUIN",
+              "initials": "NJ",
+              "nameShort": "N JOAQUIN",
+              "nameShort2": "JOAQUIN",
+              "slug": "nikolaus-joaquin",
+              "countryCode": "INA",
+              "countryName": null,
+              "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
+              "avatar": {
+                "title": "Nikolaus JOAQUIN",
+                "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1784013139/assets/players/thumbnail/55669.jpg"
+              }
+            }
+          ],
           "linkName": null
         },
         "team2": {
-          "countryCode": null,
-          "countryFlagUrl": null,
+          "countryCode": "KOR",
+          "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/KOR.png",
           "teamId": null,
           "teamName": null,
-          "players": [],
+          "players": [
+            {
+              "id": "82502",
+              "nameDisplay": "NA Sung Seung",
+              "nameType": 1,
+              "firstName": "Sung Seung",
+              "lastName": "NA",
+              "initials": "NS",
+              "nameShort": "NA S S ",
+              "nameShort2": "NA",
+              "slug": "sung-seung-na",
+              "countryCode": "KOR",
+              "countryName": null,
+              "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/KOR.png",
+              "avatar": {
+                "title": "Sung Seung NA",
+                "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1604897813/assets/players/thumbnail/82502.jpg"
+              }
+            },
+            {
+              "id": "72646",
+              "nameDisplay": "WANG Chan",
+              "nameType": 1,
+              "firstName": "Chan",
+              "lastName": "WANG",
+              "initials": "WC",
+              "nameShort": "WANG C",
+              "nameShort2": "WANG",
+              "slug": "chan-wang",
+              "countryCode": "KOR",
+              "countryName": null,
+              "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/KOR.png",
+              "avatar": {
+                "title": "Chan WANG",
+                "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1604896428/assets/players/thumbnail/72646.jpg"
+              }
+            }
+          ],
           "linkName": null
         },
-        "team1seed": null,
+        "team1seed": "1",
         "team2seed": null,
-        "matchTime": null,
-        "matchTimeUtc": null,
+        "matchTime": "2026-11-29 13:40:00",
+        "matchTimeUtc": "2026-11-29 08:10:00",
         "matchStatus": "N",
-        "oopRound": null,
-        "oopText": null,
-        "oopTypeId": null,
+        "oopRound": "3",
+        "oopText": "Followed by",
+        "oopTypeId": 0,
         "eventName": "MD",
         "roundName": "Final",
         "drawName": "MD",
-        "courtName": "",
-        "courtCode": null,
-        "courtIndex": null,
-        "locationName": null,
+        "courtName": "Court 1",
+        "courtCode": "1",
+        "courtIndex": 0,
+        "locationName": "Main Location",
         "duration": null,
         "matchOrder": null,
         "matchTypeId": 3,
         "matchTypeValue": "Men's Doubles",
-        "reliability": null,
+        "reliability": 1,
         "score": [],
         "matches": [],
         "isTeamMatch": false
@@ -8158,7 +8258,7 @@
       "isTeamMatch": false,
       "scoreStatus": 0,
       "scoreStatusValue": "Normal",
-      "winner": 0,
+      "winner": 1,
       "team1": {
         "countryCode": "INA",
         "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
@@ -8251,10 +8351,10 @@
       },
       "team1seed": "1",
       "team2seed": "7",
-      "matchTime": "2026-11-28 15:20:00",
-      "matchTimeUtc": "2026-11-28 09:50:00",
-      "matchStatus": "N",
-      "matchStatusValue": "none",
+      "matchTime": "2026-11-28 15:25:00",
+      "matchTimeUtc": "2026-11-28 10:25:00",
+      "matchStatus": "F",
+      "matchStatusValue": "Finished",
       "oopRound": "5",
       "oopText": "Followed by",
       "oopTypeId": 0,
@@ -8266,14 +8366,29 @@
       "courtCode": "1",
       "courtIndex": 0,
       "locationName": "Main Location",
-      "duration": null,
-      "time": "00:00",
+      "duration": 34,
+      "time": "00:34",
       "matchOrder": null,
       "matchTypeId": 3,
       "matchTypeValue": "Men's Doubles",
       "matchTypeNo": null,
       "reliability": 1,
-      "score": [],
+      "score": [
+        {
+          "set": 1,
+          "home": 21,
+          "away": 14,
+          "lastPointWinner": null,
+          "serve": null
+        },
+        {
+          "set": 2,
+          "home": 21,
+          "away": 13,
+          "lastPointWinner": null,
+          "serve": null
+        }
+      ],
       "matches": []
     },
     {
@@ -8284,7 +8399,7 @@
       "isTeamMatch": false,
       "scoreStatus": 0,
       "scoreStatusValue": "Normal",
-      "winner": 0,
+      "winner": 1,
       "team1": {
         "countryCode": "KOR",
         "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/KOR.png",
@@ -8377,15 +8492,156 @@
       },
       "team1seed": null,
       "team2seed": "2",
-      "matchTime": "2026-11-28 13:40:00",
-      "matchTimeUtc": "2026-11-28 08:10:00",
+      "matchTime": "2026-11-28 13:15:00",
+      "matchTimeUtc": "2026-11-28 08:15:00",
+      "matchStatus": "F",
+      "matchStatusValue": "Finished",
+      "oopRound": "3",
+      "oopText": "Followed by",
+      "oopTypeId": 0,
+      "eventName": "MD",
+      "roundName": "SF",
+      "drawName": "MD",
+      "drawCode": "6",
+      "courtName": "Court 1",
+      "courtCode": "1",
+      "courtIndex": 0,
+      "locationName": "Main Location",
+      "duration": 43,
+      "time": "00:43",
+      "matchOrder": null,
+      "matchTypeId": 3,
+      "matchTypeValue": "Men's Doubles",
+      "matchTypeNo": null,
+      "reliability": 1,
+      "score": [
+        {
+          "set": 1,
+          "home": 21,
+          "away": 16,
+          "lastPointWinner": null,
+          "serve": null
+        },
+        {
+          "set": 2,
+          "home": 22,
+          "away": 20,
+          "lastPointWinner": null,
+          "serve": null
+        }
+      ],
+      "matches": []
+    },
+    {
+      "id": 1572658,
+      "code": "179",
+      "tournamentCode": "C7F5AAA6-8A74-40A0-A7B3-EF072887354C",
+      "tournamentName": "Syed Modi India International 2026",
+      "isTeamMatch": false,
+      "scoreStatus": 0,
+      "scoreStatusValue": "Normal",
+      "winner": 0,
+      "team1": {
+        "countryCode": "INA",
+        "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
+        "teamId": null,
+        "teamName": null,
+        "players": [
+          {
+            "id": "99781",
+            "nameDisplay": "Raymond INDRA",
+            "nameType": 0,
+            "firstName": "Raymond",
+            "lastName": "INDRA",
+            "initials": "RI",
+            "nameShort": "R INDRA",
+            "nameShort2": "INDRA",
+            "slug": "raymond-indra",
+            "countryCode": "INA",
+            "countryName": null,
+            "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
+            "avatar": {
+              "title": "Raymond INDRA",
+              "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1784013460/assets/players/thumbnail/99781.jpg"
+            }
+          },
+          {
+            "id": "55669",
+            "nameDisplay": "Nikolaus JOAQUIN",
+            "nameType": 0,
+            "firstName": "Nikolaus",
+            "lastName": "JOAQUIN",
+            "initials": "NJ",
+            "nameShort": "N JOAQUIN",
+            "nameShort2": "JOAQUIN",
+            "slug": "nikolaus-joaquin",
+            "countryCode": "INA",
+            "countryName": null,
+            "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/INA.png",
+            "avatar": {
+              "title": "Nikolaus JOAQUIN",
+              "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1784013139/assets/players/thumbnail/55669.jpg"
+            }
+          }
+        ],
+        "linkName": null
+      },
+      "team2": {
+        "countryCode": "KOR",
+        "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/KOR.png",
+        "teamId": null,
+        "teamName": null,
+        "players": [
+          {
+            "id": "82502",
+            "nameDisplay": "NA Sung Seung",
+            "nameType": 1,
+            "firstName": "Sung Seung",
+            "lastName": "NA",
+            "initials": "NS",
+            "nameShort": "NA S S ",
+            "nameShort2": "NA",
+            "slug": "sung-seung-na",
+            "countryCode": "KOR",
+            "countryName": null,
+            "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/KOR.png",
+            "avatar": {
+              "title": "Sung Seung NA",
+              "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1604897813/assets/players/thumbnail/82502.jpg"
+            }
+          },
+          {
+            "id": "72646",
+            "nameDisplay": "WANG Chan",
+            "nameType": 1,
+            "firstName": "Chan",
+            "lastName": "WANG",
+            "initials": "WC",
+            "nameShort": "WANG C",
+            "nameShort2": "WANG",
+            "slug": "chan-wang",
+            "countryCode": "KOR",
+            "countryName": null,
+            "countryFlagUrl": "https://img.bwfbadminton.com/image/upload/v2/assets/flag-circle-svg-custom/KOR.png",
+            "avatar": {
+              "title": "Chan WANG",
+              "thumbnailUrl": "https://img.bwfbadminton.com/image/upload/v1604896428/assets/players/thumbnail/72646.jpg"
+            }
+          }
+        ],
+        "linkName": null
+      },
+      "team1seed": "1",
+      "team2seed": null,
+      "matchTime": "2026-11-29 13:40:00",
+      "matchTimeUtc": "2026-11-29 08:10:00",
       "matchStatus": "N",
       "matchStatusValue": "none",
       "oopRound": "3",
       "oopText": "Followed by",
       "oopTypeId": 0,
       "eventName": "MD",
-      "roundName": "SF",
+      "roundName": "Final",
       "drawName": "MD",
       "drawCode": "6",
       "courtName": "Court 1",
@@ -8399,58 +8655,6 @@
       "matchTypeValue": "Men's Doubles",
       "matchTypeNo": null,
       "reliability": 1,
-      "score": [],
-      "matches": []
-    },
-    {
-      "id": 1572658,
-      "code": "179",
-      "tournamentCode": "C7F5AAA6-8A74-40A0-A7B3-EF072887354C",
-      "tournamentName": "Syed Modi India International 2026",
-      "isTeamMatch": false,
-      "scoreStatus": 0,
-      "scoreStatusValue": "Normal",
-      "winner": 0,
-      "team1": {
-        "countryCode": null,
-        "countryFlagUrl": null,
-        "teamId": null,
-        "teamName": null,
-        "players": [],
-        "linkName": null
-      },
-      "team2": {
-        "countryCode": null,
-        "countryFlagUrl": null,
-        "teamId": null,
-        "teamName": null,
-        "players": [],
-        "linkName": null
-      },
-      "team1seed": null,
-      "team2seed": null,
-      "matchTime": null,
-      "matchTimeUtc": null,
-      "matchStatus": "N",
-      "matchStatusValue": "none",
-      "oopRound": null,
-      "oopText": null,
-      "oopTypeId": null,
-      "eventName": "MD",
-      "roundName": "Final",
-      "drawName": "MD",
-      "drawCode": "6",
-      "courtName": "",
-      "courtCode": null,
-      "courtIndex": null,
-      "locationName": null,
-      "duration": null,
-      "time": "00:00",
-      "matchOrder": null,
-      "matchTypeId": 3,
-      "matchTypeValue": "Men's Doubles",
-      "matchTypeNo": null,
-      "reliability": null,
       "score": [],
       "matches": []
     }
